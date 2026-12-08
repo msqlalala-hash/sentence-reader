@@ -1,0 +1,12 @@
+# 临时诊断与语法检查文件
+check.js
+*.log
+
+# 界面预览截图
+preview*.png
+
+# 已废弃的摄影意象图（词卡已改为纯文字）
+assets/
+
+# Chrome 调试数据目录
+chrome-*/
