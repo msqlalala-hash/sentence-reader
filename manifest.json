@@ -1,7 +1,7 @@
 {
   "name": "句读英语 · 读到哪里，懂到哪里",
   "short_name": "句读英语",
-  "description": "跟随朗读索引的短语级互译、点词即懂与简笔语感图。",
+  "description": "跟随朗读索引的短语级互译、点词即懂与中英互译阅读器。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
